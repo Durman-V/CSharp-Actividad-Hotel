@@ -1,0 +1,14 @@
+C:\Users\SENA\Desktop\Hotel_C#\bin\Debug\net10.0\Hotel_C#.exe
+C:\Users\SENA\Desktop\Hotel_C#\bin\Debug\net10.0\Hotel_C#.deps.json
+C:\Users\SENA\Desktop\Hotel_C#\bin\Debug\net10.0\Hotel_C#.runtimeconfig.json
+C:\Users\SENA\Desktop\Hotel_C#\bin\Debug\net10.0\Hotel_C#.dll
+C:\Users\SENA\Desktop\Hotel_C#\bin\Debug\net10.0\Hotel_C#.pdb
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\Hotel_C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\Hotel_C#.AssemblyInfoInputs.cache
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\Hotel_C#.AssemblyInfo.cs
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\Hotel_C#.csproj.CoreCompileInputs.cache
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\Hotel_C#.dll
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\refint\Hotel_C#.dll
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\Hotel_C#.pdb
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\Hotel_C#.genruntimeconfig.cache
+C:\Users\SENA\Desktop\Hotel_C#\obj\Debug\net10.0\ref\Hotel_C#.dll
